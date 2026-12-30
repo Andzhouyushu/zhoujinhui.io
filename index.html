@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
   <meta
     name="description"
-    content="周进辉，嵌入式与智能硬件工程师。关注 STM32、ESP32、PLC、智能硬件与软硬件协同开发。"
+    content="周进辉，嵌入式与智能硬件工程师。关注 STM32、ESP32、PLC、智能硬件、Rust 桌面应用与软硬件协同开发。"
   >
   <title>周进辉｜智能硬件与工业控制工程师</title>
   <style>
@@ -312,6 +312,19 @@
       font-size: .78rem;
     }
 
+    .project-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--green-dark);
+      font-size: .88rem;
+      font-weight: 650;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    .project-link:hover {
+      border-bottom-color: var(--green-dark);
+    }
+
     .education-card {
       display: flex;
       flex-wrap: wrap;
@@ -410,7 +423,7 @@
         <h1>周进辉<span>嵌入式开发 · 智能硬件工程师</span></h1>
         <p class="hero-intro">
           具备嵌入式系统开发与智能硬件设计实践经验，关注从电路设计、
-          PCB 绘制到固件开发和系统调试的完整流程。
+          PCB 绘制、固件开发到 Rust 桌面端与系统调试的完整流程。
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">查看项目</a>
@@ -427,9 +440,9 @@
       </div>
       <div class="card about-card">
         <p>
-          熟悉 STM32、ESP8266 等平台，掌握 UART、I²C 等通信协议，
-          能参与完成原理图设计、PCB 绘制、固件开发与系统调试。
-          热衷于边缘智能与人机交互方向，具备工程实践能力与跨团队沟通能力。
+          熟悉 STM32、ESP8266、ESP32-S3 等平台，掌握 UART、I²C、SPI、CAN 等通信协议，
+          能参与完成原理图设计、PCB 绘制、固件开发与系统调试；同时具备 Rust / Tauri + React
+          上位机开发与跨设备协同经验，热衷于边缘智能、音视频可视化与人机交互方向。
         </p>
         <div class="facts">
           <div class="fact"><small>教育背景</small><strong>西安石油大学 · 本科</strong></div>
@@ -438,48 +451,75 @@
         </div>
       </div>
     </section>
-<section id="skills">
-  <div class="section-heading">
-    <h2>技术技能</h2><span>SKILLS</span>
-  </div>
-  <div class="skills-grid">
-    <article class="card skill-card">
-      <h3>编程与平台</h3>
-      <p>C、C++11、Python（基础）；STM32、ESP8266、Arduino、51 单片机；了解 PLC 程序调整与调试</p>
-    </article>
-    <article class="card skill-card">
-      <h3>通信协议</h3>
-      <p>熟悉 UART、RS485、RS232、CAN、I²C、SPI；了解 Modbus</p>
-    </article>
-    <article class="card skill-card">
-      <h3>开发工具</h3>
-      <p>熟悉 STM32CubeMX、STM32CubeIDE、Keil、VS Code、Linux；了解 Visual Studio、GCC；接触 Vim</p>
-    </article>
-    <article class="card skill-card">
-      <h3>硬件与调试</h3>
-      <p>熟练使用嘉立创 EDA、示波器、逻辑分析仪和万用表；了解 Altium Designer；具备 ADC 采样与信号调试经验</p>
-    </article>
-  </div>
-</section>
+
+    <section id="skills">
+      <div class="section-heading">
+        <h2>技术技能</h2><span>SKILLS</span>
+      </div>
+      <div class="skills-grid">
+        <article class="card skill-card">
+          <h3>编程与平台</h3>
+          <p>C、C++11、Rust、TypeScript / React、Python（基础）；STM32、ESP8266、ESP32-S3、Arduino、51 单片机；了解 PLC 程序调整与调试</p>
+        </article>
+        <article class="card skill-card">
+          <h3>通信协议</h3>
+          <p>熟悉 UART、RS485、RS232、CAN、I²C、SPI、UDP；了解 Modbus、DRGB UDP 协议</p>
+        </article>
+        <article class="card skill-card">
+          <h3>开发工具</h3>
+          <p>熟悉 STM32CubeMX、STM32CubeIDE、Keil、VS Code、Linux、Git / GitHub；了解 Visual Studio、GCC、Tauri / Vite；接触 Vim</p>
+        </article>
+        <article class="card skill-card">
+          <h3>硬件与调试</h3>
+          <p>熟练使用嘉立创 EDA、示波器、逻辑分析仪和万用表；了解 Altium Designer；具备 ADC 采样、信号调试、电平转换与多点供电电源设计经验</p>
+        </article>
+      </div>
+    </section>
 
     <section id="projects" class="stack-section">
       <div class="section-heading">
         <h2>项目经历</h2><span>PROJECTS</span>
       </div>
-<article class="card experience-card">
-  <div class="item-top">
-    <h3>调试工程师</h3>
-    <div class="item-meta"><strong>西安航天赛能自动化科技有限公司</strong> · 2025.08—至今</div>
-  </div>
-  <ul>
-    <li>负责 PLC 程序的调整与修改，参与现场设备调试与联调。</li>
-    <li>深入理解 RS485 通信协议，完成设备间通信配置与问题排查。</li>
-    <li>参与自动化产线调试，积累现场问题定位与跨部门协作经验。</li>
-  </ul>
-  <div class="tags">
-    <span class="tag">PLC</span><span class="tag">RS485</span>
-    <span class="tag">现场调试</span>
-  </div>
+
+      <article class="card project-card">
+        <div class="item-top">
+          <h3>基于 ESP32/ESP8266 与 Tauri/Rust 的桌面环境光控制系统（开源）</h3>
+          <div class="item-meta"><strong>个人开源项目</strong> · 2026</div>
+        </div>
+        <ul>
+          <li>设计并实现“屏幕/音频捕捉 → Rust 处理 → UDP 局域网传输 → 控制器 → WS2812B 灯带”的低延迟完整链路。</li>
+          <li>使用 Tauri 2 + React/TypeScript + Rust 开发桌面端，实现多显示器边缘映射、1×/2×/4× 归一化采样、空间/时间平滑与完整色彩校正管线。</li>
+          <li>基于 WASAPI 回环与 RustFFT 实现左右声道实时 FFT 音频分析，支持频谱、VU、流星、火焰等音效，并提供游戏枪声/脚步左右声道分色提示。</li>
+          <li>编写 ESP8266 / ESP32-S3 固件（FastLED + UDP DRGB），实现蓝/绿/黄状态灯效、按包长动态解析灯数、局域网自动发现。</li>
+          <li>硬件侧完成 XT60 大电流输入、船型开关、保险丝与防反接、SN74AHCT125 3.3V→5V 电平转换、330Ω 数据串阻及灯带首尾多点供电接口设计。</li>
+          <li>实现虚拟桌面数字孪生预览、多显示器缩略、自定义壁纸、系统托盘、配置 Profile 持久化、便携版打包，并通过 GitHub 开源发布。</li>
+        </ul>
+        <a class="project-link" href="https://github.com/Andzhouyushu/Ambilight-controller" target="_blank" rel="noreferrer">
+          GitHub 源码：Ambilight-controller →
+        </a>
+        <div class="tags">
+          <span class="tag">Rust</span><span class="tag">Tauri 2</span>
+          <span class="tag">React</span><span class="tag">ESP32-S3</span>
+          <span class="tag">ESP8266</span><span class="tag">WS2812B</span>
+          <span class="tag">FFT / WASAPI</span><span class="tag">UDP</span>
+          <span class="tag">PCB / 电源设计</span>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <div class="item-top">
+          <h3>基于 STM32F103 的溺水自动求助设备</h3>
+          <div class="item-meta"><strong>个人项目</strong> · 2025.10—2025.11</div>
+        </div>
+        <ul>
+          <li>以 STM32F103 为主控，设计可穿戴溺水检测与自动求助装置。</li>
+          <li>实现溺水状态判定后自动充气、声光报警，并通过短信发送求助信息。</li>
+          <li>完成传感器采集、状态机判定与执行机构联动的软硬件协同调试。</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">STM32F103</span><span class="tag">传感器</span>
+          <span class="tag">自动充气</span><span class="tag">短信报警</span>
+        </div>
       </article>
 
       <article class="card project-card">
@@ -519,8 +559,24 @@
 
     <section id="experience" class="stack-section">
       <div class="section-heading">
-        <h2>实习与其他经历</h2><span>EXPERIENCE</span>
+        <h2>工作与实习经历</h2><span>EXPERIENCE</span>
       </div>
+
+      <article class="card experience-card">
+        <div class="item-top">
+          <h3>调试工程师</h3>
+          <div class="item-meta"><strong>西安航天赛能自动化科技有限公司</strong> · 2025.08—至今</div>
+        </div>
+        <ul>
+          <li>负责 PLC 程序的调整与修改，参与现场设备调试与联调。</li>
+          <li>深入理解 RS485 通信协议，完成设备间通信配置与问题排查。</li>
+          <li>参与自动化产线调试，积累现场问题定位与跨部门协作经验。</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">PLC</span><span class="tag">RS485</span>
+          <span class="tag">现场调试</span>
+        </div>
+      </article>
 
       <article class="card experience-card">
         <div class="item-top">
@@ -544,21 +600,6 @@
           <li>负责公众号内容撰写与视觉设计，积累跨职能协作经验。</li>
         </ul>
       </article>
-      <article class="card project-card">
-  <div class="item-top">
-    <h3>基于 STM32F103 的溺水自动求助设备</h3>
-    <div class="item-meta"><strong>个人项目</strong> · 2025.10—2025.11</div>
-  </div>
-  <ul>
-    <li>以 STM32F103 为主控，设计可穿戴溺水检测与自动求助装置。</li>
-    <li>实现溺水状态判定后自动充气、声光报警，并通过短信发送求助信息。</li>
-    <li>完成传感器采集、状态机判定与执行机构联动的软硬件协同调试。</li>
-  </ul>
-  <div class="tags">
-    <span class="tag">STM32F103</span><span class="tag">传感器</span>
-    <span class="tag">自动充气</span><span class="tag">短信报警</span>
-  </div>
-</article>
     </section>
 
     <section id="education">
@@ -584,6 +625,7 @@
           <a href="tel:15129705509">电话：15129705509</a>
           <a href="mailto:1130056752@qq.com">邮箱：1130056752@qq.com</a>
           <a href="mailto:zjh1130056752@outlook.com">邮箱：zjh1130056752@outlook.com</a>
+          <a href="https://github.com/Andzhouyushu/Ambilight-controller" target="_blank" rel="noreferrer">GitHub 开源项目</a>
         </div>
       </div>
     </section>
