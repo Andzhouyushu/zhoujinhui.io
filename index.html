@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
   <meta
     name="description"
-    content="周进辉，嵌入式与智能硬件工程师。关注 STM32、ESP32、PLC、智能硬件、Rust 桌面应用与软硬件协同开发。"
+    content="周进辉，嵌入式与智能硬件工程师。关注 STM32、ESP32-S3、PLC、Rust 桌面端、音频 FFT 可视化与软硬件协同开发。"
   >
   <title>周进辉｜智能硬件与工业控制工程师</title>
   <style>
@@ -390,13 +390,12 @@
       .about-card, .project-card, .experience-card { padding: 20px; }
       .contact { padding: 22px; }
     }
-    
-.stack-section {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
 
+    .stack-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -423,7 +422,7 @@
         <h1>周进辉<span>嵌入式开发 · 智能硬件工程师</span></h1>
         <p class="hero-intro">
           具备嵌入式系统开发与智能硬件设计实践经验，关注从电路设计、
-          PCB 绘制、固件开发到 Rust 桌面端与系统调试的完整流程。
+          PCB 绘制、固件开发到 Rust 桌面端、音频可视化与系统调试的完整流程。
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">查看项目</a>
@@ -440,9 +439,9 @@
       </div>
       <div class="card about-card">
         <p>
-          熟悉 STM32、ESP8266、ESP32-S3 等平台，掌握 UART、I²C、SPI、CAN 等通信协议，
-          能参与完成原理图设计、PCB 绘制、固件开发与系统调试；同时具备 Rust / Tauri + React
-          上位机开发与跨设备协同经验，热衷于边缘智能、音视频可视化与人机交互方向。
+          熟悉 STM32、ESP8266、ESP32-S3 等平台，掌握 UART、I²C、SPI、CAN、UDP 等通信协议，
+          能参与完成原理图设计、PCB 绘制、固件开发与系统调试；同时具备 Rust / Tauri 2 + React
+          桌面端开发、音频 FFT 可视化、硬件遥测与跨设备协同经验，热衷于边缘智能、音视频可视化与人机交互方向。
         </p>
         <div class="facts">
           <div class="fact"><small>教育背景</small><strong>西安石油大学 · 本科</strong></div>
@@ -463,15 +462,15 @@
         </article>
         <article class="card skill-card">
           <h3>通信协议</h3>
-          <p>熟悉 UART、RS485、RS232、CAN、I²C、SPI、UDP；了解 Modbus、DRGB UDP 协议</p>
+          <p>熟悉 UART、RS485、RS232、CAN、I²C、SPI、UDP；了解 Modbus、DRGB UDP、自定义局域网发现与硬件遥测协议</p>
         </article>
         <article class="card skill-card">
           <h3>开发工具</h3>
-          <p>熟悉 STM32CubeMX、STM32CubeIDE、Keil、VS Code、Linux、Git / GitHub；了解 Visual Studio、GCC、Tauri / Vite；接触 Vim</p>
+          <p>熟悉 STM32CubeMX、STM32CubeIDE、Keil、VS Code、Linux、Git / GitHub；了解 Visual Studio、GCC、Tauri 2 / Vite；接触 Vim</p>
         </article>
         <article class="card skill-card">
           <h3>硬件与调试</h3>
-          <p>熟练使用嘉立创 EDA、示波器、逻辑分析仪和万用表；了解 Altium Designer；具备 ADC 采样、信号调试、电平转换与多点供电电源设计经验</p>
+          <p>熟练使用嘉立创 EDA、示波器、逻辑分析仪和万用表；了解 Altium Designer；具备 ADC 采样、信号调试、多通道电平转换与大电流多点供电电源设计经验</p>
         </article>
       </div>
     </section>
@@ -487,12 +486,12 @@
           <div class="item-meta"><strong>个人开源项目</strong> · 2026</div>
         </div>
         <ul>
-          <li>设计并实现“屏幕/音频捕捉 → Rust 处理 → UDP 局域网传输 → 控制器 → WS2812B 灯带”的低延迟完整链路。</li>
-          <li>使用 Tauri 2 + React/TypeScript + Rust 开发桌面端，实现多显示器边缘映射、1×/2×/4× 归一化采样、空间/时间平滑与完整色彩校正管线。</li>
-          <li>基于 WASAPI 回环与 RustFFT 实现左右声道实时 FFT 音频分析，支持频谱、VU、流星、火焰等音效，并提供游戏枪声/脚步左右声道分色提示。</li>
-          <li>编写 ESP8266 / ESP32-S3 固件（FastLED + UDP DRGB），实现蓝/绿/黄状态灯效、按包长动态解析灯数、局域网自动发现。</li>
-          <li>硬件侧完成 XT60 大电流输入、船型开关、保险丝与防反接、SN74AHCT125 3.3V→5V 电平转换、330Ω 数据串阻及灯带首尾多点供电接口设计。</li>
-          <li>实现虚拟桌面数字孪生预览、多显示器缩略、自定义壁纸、系统托盘、配置 Profile 持久化、便携版打包，并通过 GitHub 开源发布。</li>
+          <li>设计并实现“屏幕/音频捕捉 → Rust 多线程处理 → UDP 局域网传输 → 控制器 → WS2812B 灯带”的低延迟完整链路。</li>
+          <li>使用 Tauri 2 + React/TypeScript + Rust 开发桌面端，支持多显示器边缘映射、1×~8× 归一化采样、3/5 抽头空间平滑、时间 EMA、色温/抖动及完整色彩校正管线。</li>
+          <li>基于 WASAPI 回环与 RustFFT 实现左右声道实时 FFT 音频分析，内置综合律动、左右频谱、镜像频谱、VU/峰值、低音脉冲、极光、彩虹、声控流星雨、能量波、波形与音频动态火焰等 12+ 音效，并支持游戏枪声/脚步左右声道分色提示。</li>
+          <li>编写 ESP8266 / ESP32-S3-N16R8 固件（FastLED + UDP DRGB 21324），实现状态灯效、按包长动态解析灯数、<code>AMB_DISCOVER</code> 自动发现、<code>AMB_STATUS</code> 硬件遥测（Heap/PSRAM/RSSI/信道/FPS/重启原因）与 <code>AMB_TXPWR</code> 动态发射功率调节（近距离降至 8.5dBm 降温）。</li>
+          <li>硬件侧完成 XT60 大电流输入、船型开关、15A 保险丝、15SQ045 防反接、SN74AHCT125 3.3V→5V 四通道电平转换、330Ω 数据串阻及灯带首尾多点供电接口设计。</li>
+          <li>实现虚拟桌面数字孪生预览（墙面漫反射光晕防过曝、多显示器缩略、自定义壁纸、LED 物理索引映射）、抓屏性能剖析、主题变量化（云母/磨砂/自定义背景）、系统托盘与便携版打包，并通过 GitHub 开源发布。</li>
         </ul>
         <a class="project-link" href="https://github.com/Andzhouyushu/Ambilight-controller" target="_blank" rel="noreferrer">
           GitHub 源码：Ambilight-controller →
